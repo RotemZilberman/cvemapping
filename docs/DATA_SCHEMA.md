@@ -13,8 +13,6 @@ The rebuilt dataset uses a **single schema** for all CVE entries, whether stored
 | `product` | string | Yes | Product or device name |
 | `affected_versions` | string or array | Yes | Version range or list (e.g. `"2.4.49–2.4.50"`) |
 | `vulnerability_type` | string | Yes | e.g. Path Traversal, RCE, Auth Bypass |
-| `exploit_availability` | string | Yes | `python3` (only supported) |
-| `authentication_required` | string | Yes | `none` \| `required` \| `optional` |
 | `shodan_query` | string | No | Shodan search query |
 | `censys_query` | string | No | Censys search query |
 | `fofa_query` | string | No | FOFA search query |
